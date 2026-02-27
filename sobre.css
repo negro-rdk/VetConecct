@@ -1,0 +1,60 @@
+/* SOBRE - TEMA INSTITUCIONAL NOTURNO */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #EAEAEA;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #0B0F1A, #240046);
+    background-size: 200% 200%;
+    animation: gradientMove 20s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: rgba(10, 10, 20, 0.6);
+    backdrop-filter: blur(15px);
+}
+
+header h1 {
+    color: #9D4EDD;
+}
+
+main {
+    flex: 1;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+section {
+    width: 90%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 40px rgba(157,78,221,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(10,10,20,0.7);
+}
